@@ -1,0 +1,14 @@
+services:
+  medicos:
+    build: ./medicos
+    ports:
+      - "8091:8091"
+
+  citas:
+    build: ./citas
+    ports:
+      - "8092:8092"
+    environment:
+      - MEDICOS_URL=http://medicos:8091
+    depends_on:
+      - medicos
