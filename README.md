@@ -12,7 +12,3 @@
 - `citas/`: Microservicio de Citas (puerto `8092`, base de datos H2 `citas`)
 - `compose.yaml`: Orquestación de ambos servicios con Docker Compose (`MEDICOS_URL=http://medicos:8091`)
 
-## Ejecución con Docker
-```bash
-docker compose up --build
-```
